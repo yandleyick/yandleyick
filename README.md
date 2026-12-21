@@ -3,9 +3,9 @@
 I’m Julian McLendon. At [**^jUjU software**](https://github.com/yandleyick/jUjU-software) I build games, restore Overwatch footage and make interactive art.
 
 <p align="center">
-  <a href="https://yandleyick.com/mahasamadhi/watch/"><img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="35%"></a>
-  <a href="https://yandleyick.com/aimgod/"><img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="31%"></a>
-  <a href="https://yandleyick.com/movie-night/"><img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="31%"></a>
+  <a href="https://yandleyick.com/mahasamadhi/watch/"><img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="34%"></a>
+  <a href="https://yandleyick.com/aimgod/"><img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="30%"></a>
+  <a href="https://yandleyick.com/movie-night/"><img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="30%"></a>
 </p>
 
 | On [yandleyick.com](https://yandleyick.com/) | What to try |
