@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/yy.svg" width="30" height="30" alt="yy"> CANDLESTICK
+# <img src="https://raw.githubusercontent.com/yandleyick/jUjU-software/main/projects/site/images/yy.svg" width="30" height="30" alt="yy"> candlestick
 
-I’m [Julian McLendon](https://yandleyick.com/), the Tracer player known as Candlestick in Overwatch. I founded [**^jUjU software**](https://github.com/yandleyick/jUjU-software) to build games, video tools and interactive art.
+I’m [Julian McLendon](https://yandleyick.com/), the Tracer player known as candlestick in Overwatch. I founded [**^jUjU software**](https://github.com/yandleyick/jUjU-software) to build games, video tools and interactive art.
 
 ## OW-Synth V4 · Overwatch video restoration
 
@@ -20,7 +20,7 @@ I built a five-frame model to restore compressed gameplay at twice the width and
 
 | On [yandleyick.com](https://yandleyick.com/) | What to try |
 | --- | --- |
-| **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4)** | Toggle between 1080p and my 4K60 restoration as the song plays. |
+| **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4)** | Choose **Compare cuts** to toggle between 1080p and my 4K60 restoration. |
 | **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Build an FFmpeg command or browse 88 tools and resources. |
 | **[FRAME & movie night](https://yandleyick.com/movie-night/)** | Scrub through a film and watch both players stay in sync. |
 | **[AIM GOD](https://yandleyick.com/aimgod/)** | Watch the duel trailer and compare 43 fighters across nine arenas. |
