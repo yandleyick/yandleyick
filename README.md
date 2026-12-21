@@ -25,3 +25,5 @@ I’m Julian McLendon. At [**^jUjU software**](https://github.com/yandleyick/jUj
 **[All 48 projects](https://github.com/yandleyick/jUjU-software/tree/main/projects)** · [OW-Synth code](https://github.com/yandleyick/jUjU-software/tree/main/projects/ow-v4) · [Windows & Mac source](https://github.com/yandleyick/jUjU-software/tree/main/projects/movie-night/source) · [Toolkit source](https://github.com/yandleyick/candlestick-creator-toolkit) · [FPS guide](https://github.com/yandleyick/CandlestickDebloat)
 
 I use [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) for YouTube clips and [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) for video embedded in a page.
+
+[*Peak: Secrets from the New Science of Expertise*](https://en.wikipedia.org/wiki/Peak:_Secrets_from_the_New_Science_of_Expertise) ← change your life.
