@@ -21,7 +21,7 @@ I built a five-frame model to restore compressed gameplay at twice the width and
 | On [yandleyick.com](https://yandleyick.com/?via=github-profile) | What to try |
 | --- | --- |
 | **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-profile)** | Choose **Compare cuts** to toggle between 1080p and my 4K60 restoration. |
-| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-profile)** | Build an FFmpeg command or browse 88 tools and resources. |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-profile)** | Browse 120 tools and resources, including 40 portable Windows packages. |
 | **[FRAME & movie night](https://yandleyick.com/movie-night/?via=github-profile)** | Scrub through a film and watch both players stay in sync. |
 | **[AIM GOD](https://yandleyick.com/aimgod/?via=github-profile)** | Watch the duel trailer and compare 43 fighters across nine arenas. |
 | **[Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-profile)** | Explore four scenes in 3D, [watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-profile) or [view stills](https://yandleyick.com/?via=github-profile#stills). |
