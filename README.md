@@ -14,7 +14,7 @@ I’m [Julian McLendon](https://yandleyick.com/portfolio/?via=github-profile#abo
 | --- | --- |
 | **[AIM GOD](https://yandleyick.com/aimgod/?via=github-profile)** · Free alpha | Pick from 43 fighters and 26 arenas. Warm up against a bot or duel online. First to 20 eliminations wins. |
 | **[Harmony](https://yandleyick.com/harmony/?via=github-profile)** · 0.3 Beta | Start a voice call, send a message or share your screen at 1080p. Join Harmony Main or host your own server. |
-| **[FRAME](https://yandleyick.com/movie-night/?via=github-profile)** · 0.5.1 | Invite a friend to watch the same cut. Pause or rewind together, even if they use [movie night for Mac](https://yandleyick.com/movie-night/?via=github-profile#mac). [Try the sync demo](https://yandleyick.com/movie-night/?via=github-profile#demo). |
+| **[FRAME](https://yandleyick.com/movie-night/?via=github-profile)** · 0.5.1 | An all-in-one torrent player with RuTracker integration. Find a movie, track the download and play it from your library. [Mac companion](https://yandleyick.com/movie-night/?via=github-profile#mac). |
 
 ## Play in your browser
 
