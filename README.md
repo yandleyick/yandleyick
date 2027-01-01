@@ -24,7 +24,7 @@ V5 matched the reference more closely than [V4](https://github.com/yandleyick/jU
 | Download | What to try |
 | --- | --- |
 | **[AIM GOD](https://yandleyick.com/aimgod/)** · Free alpha | Pick from 43 fighters and 26 arenas. Warm up against a bot or duel online. First to 20 eliminations wins. |
-| **[Harmony](https://yandleyick.com/harmony/)** · 0.3 Beta | Start a voice call, send a message or share your screen at 1080p. Join Harmony Main or host your own server. |
+| **[Harmony](https://yandleyick.com/harmony/)** · 0.4 Beta | Join a voice room, share audio without video or share a screen at 1080p. [Release notes](https://github.com/yandleyick/harmony/blob/main/docs/0.4.md) |
 | **[FRAME](https://yandleyick.com/movie-night/)** · 0.5.1 | An all-in-one torrent player with RuTracker integration. Find a movie, track the download and play it from your library. [Mac companion](https://yandleyick.com/movie-night/#mac). |
 
 ## Play in your browser
@@ -33,14 +33,16 @@ V5 matched the reference more closely than [V4](https://github.com/yandleyick/jU
 
 The [WebGL 2 engine](https://github.com/yandleyick/jUjU-software/tree/main/projects/mahasamadhi#real-time-cinematography) is at its best in the wide shots. On the bridge, the white point of Gandalf’s staff holds its own against a wall of fire. By the last scene, Gandalf himself is the light at the center of the frame.
 
+On desktop, press **F** in a scene to open [Shader Lab](https://github.com/yandleyick/jUjU-software/tree/main/projects/mahasamadhi#shader-lab). Draw mirrored ink, bend the image through it or sweep holographic foil across the frame.
+
 Lite mode reduces the combined size of the eight Fellowship models by about 89%. [Watch the film](https://yandleyick.com/mahasamadhi/watch/) · [Browse the stills](https://yandleyick.com/mahasamadhi/#stills)
 
-**[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** is now a five-round minigame. Listen to my freestyles alongside Juice WRLD’s, pick a winner or call a draw, then see how other listeners voted. Score all five rounds to unlock the Vault.
+**[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** opens with a five-round minigame. Listen to my freestyles alongside Juice WRLD’s, pick a winner or call a draw, then see how other listeners voted. Score all five rounds to unlock **293 entries**, including 49 full takes. I’ve transcribed at least **201 distinct recordings** and matched 251 Vault entries to timed transcripts. [How I indexed the recordings](https://github.com/yandleyick/jUjU-software/blob/main/PROVENANCE.md#freestyle-transcripts)
 
 ## Video tools and other projects
 
 - **[candlestick Creator Toolkit](https://yandleyick.com/creator-toolkit/)** includes 120 tools and resources, 40 portable Windows packages and an [FFmpeg command builder](https://yandleyick.com/creator-toolkit/#trim).
-- **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** lists Overwatch BattleTags by post date.
+- **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** lists 1,081 distinct Overwatch BattleTags by post date.
 - **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** has four fictional stories and a branching dating demo.
 - **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page)** traces Overwatch community stories back to threads, clips and broadcasts.
 
